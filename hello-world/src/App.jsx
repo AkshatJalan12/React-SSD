@@ -11,12 +11,14 @@ import { CardWrapper } from "./12_CardWrapper"
 import { UserDetails } from "./13_UserDeatils"
 import { ProductList } from "./14_ProductLists"
 import { Alert } from "./15_Alert"
+import { NewButton } from "./16_NewButton"
 
 function App() {
   return (
       <div>
         <Alert>Your changes has been saved!</Alert>
         <Alert type="error">Something went wrong!</Alert>
+        <NewButton/>
 
         <ProductList />
 

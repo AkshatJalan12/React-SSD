@@ -1,10 +1,7 @@
-export const Alert = ({children, type = "success"}) => {
-    return <div 
-            style= {{
-                backgroundColor: type==="success" ? "#10b981" : "#ef4444",
-                color: "black",
-                padding: "16px",
-                borderRadius: "8px",
-                marginBottom: "16px",
-            }}>{children}</div>
+import "./15_Alert.css"
+
+export const Alert = ({children, type="success"}) => {
+    return (
+    <div className={`alert ${type}`}>{children}</div>
+    ); 
 }
