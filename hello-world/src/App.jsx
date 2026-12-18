@@ -10,11 +10,15 @@ import { Greeting } from "./09_Greeting"
 import { CardWrapper } from "./12_CardWrapper"
 import { UserDetails } from "./13_UserDeatils"
 import { ProductList } from "./14_ProductLists"
+import { Alert } from "./15_Alert"
+
 function App() {
   return (
       <div>
+        <Alert>Your changes has been saved!</Alert>
+        <Alert type="error">Something went wrong!</Alert>
+
         <ProductList />
-          
 
         <UserDetails name="Bruce Wayne" isOnline = {true} isPremium={true} isNewUser={true} role="VIP"/>
         <UserDetails name="Clark Kent" isOnline = {false} role="VIP"/>
