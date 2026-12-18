@@ -8,10 +8,18 @@ import { CandidateProfile } from "./07_CandidateProfile"
 import { Product } from "./08_Product"
 import { Greeting } from "./09_Greeting"
 import { CardWrapper } from "./12_CardWrapper"
-
+import { UserDetails } from "./13_UserDeatils"
+import { ProductList } from "./14_ProductLists"
 function App() {
   return (
       <div>
+        <ProductList />
+          
+
+        <UserDetails name="Bruce Wayne" isOnline = {true} isPremium={true} isNewUser={true} role="VIP"/>
+        <UserDetails name="Clark Kent" isOnline = {false} role="VIP"/>
+        <UserDetails name="Akshat Jalan" isOnline = {false} hideOffline={true}/>
+
         <CardWrapper title="User Profile">
             <p>Bruce Wayne</p>
             <p>batman@jl.com</p>
