@@ -12,10 +12,16 @@ import { UserDetails } from "./13_UserDeatils"
 import { ProductList } from "./14_ProductLists"
 import { Alert } from "./15_Alert"
 import { NewButton } from "./16_NewButton"
+import { CustomButton, CustomButton2 } from "./16_CustomButton"
 
 function App() {
   return (
       <div>
+        <CustomButton2 text="Like"/>
+        <CustomButton2 text="Bookmark"/>
+        <br />
+        <CustomButton/>
+
         <Alert>Your changes has been saved!</Alert>
         <Alert type="error">Something went wrong!</Alert>
         <NewButton/>
